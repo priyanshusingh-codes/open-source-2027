@@ -34,8 +34,7 @@ My public engineering journey through open-source development, real-world contri
 6. Track every genuine contribution and lesson learned.
 
 ## Progress
-
-- Repository setup: In progress
+Mark repository setup as complete- Repository setup: - Repository setup: Complete
 - Organisation research: Not started
 - First issue investigation: Not started
 - Pull requests submitted: 0
